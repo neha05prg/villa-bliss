@@ -1,0 +1,46 @@
+# PHP
+*.log
+*.cache
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+
+# Database credentials
+# Note: db_connect.php contains default XAMPP credentials
+# Users should update it with their own database settings
+# For production, use db_connect.example.php as template
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+
+# System files
+desktop.ini
+.directory
+
+# Temporary files
+temp/
+tmp/
+cache/
+
+# Environment files
+.env
+.env.local
+
+# Node modules (if any JS dependencies added later)
+node_modules/
+
+# Logs
+error_log
+access_log
+*.log
+
+# Backup files
+*.sql.bak
+backup/
